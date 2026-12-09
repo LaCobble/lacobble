@@ -2,40 +2,40 @@
   "languages": [
     {
       "name": "Swift",
-      "share": 0.6044086322472231,
+      "share": 0.6081784301517736,
       "color": "#F05138",
-      "repos": 59
+      "repos": 60
     },
     {
       "name": "Python",
-      "share": 0.15953818341123155,
+      "share": 0.15831402772323433,
       "color": "#3572A5",
-      "repos": 54
+      "repos": 55
     },
     {
       "name": "HTML",
-      "share": 0.05238902184006701,
+      "share": 0.051825174009916986,
       "color": "#e34c26",
       "repos": 22
     },
     {
       "name": "JavaScript",
-      "share": 0.04907456921530815,
+      "share": 0.04853743132511741,
       "color": "#f1e05a",
       "repos": 22
     },
     {
       "name": "Java",
-      "share": 0.043478260869565216,
+      "share": 0.043010752688172046,
       "color": "#b07219",
       "repos": 4
     },
     {
       "name": "TypeScript",
-      "share": 0.03822304901029478,
+      "share": 0.037815547447736624,
       "color": "#3178c6",
       "repos": 10
     }
   ],
-  "repo_count": 92
+  "repo_count": 93
 }
